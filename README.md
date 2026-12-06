@@ -7,10 +7,12 @@ Welcome to my repository dedicated to Embedded Systems programming! Here I colle
 ## 📂 Repository Structure & Wiring Diagrams
 
 ### 🔴 Project 01: LED Basics & Terminal Inputs
-* **Code:** `ESP32_01ST_CODE.c` — Controlling an external LED via terminal blocking inputs (`getchar`) with non-matching character verification.
-* **Schematic Diagram:**
+* **Code:** `ESP32_01ST_CODE.c` — Controlling an external LED via terminal blocking inputs (`getchar`).
+* **Schematic:** 
   
-  ![LED Connection Diagram](ESP32_01ST_CODE.png)
+  ![Diagram](ESP32_01ST_CODE.png)
+
+---
 
 ### 🎛️ Project 02: Direct Button Tracking (Hold)
 * **Code:** `ESP32_02ND_CODE.c` — Real-time tracking of the external button level to instantly switch the LED state.
@@ -31,7 +33,10 @@ Welcome to my repository dedicated to Embedded Systems programming! Here I colle
 ### 🛡️ Project 04: Advanced Software Debouncing
 * **Code:** `ESP32_04TH_CODE.c` — Button trigger with software debouncing and an infinite hardware release wait-loop.
 * **Schematic:** 
+  
+  ![Diagram](ESP32_02ND_CODE.png)
 
+---
 
 ## 🛠️ Environment & Tools
 

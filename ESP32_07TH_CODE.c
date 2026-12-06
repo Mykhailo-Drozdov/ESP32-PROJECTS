@@ -18,8 +18,8 @@ static void IRAM_ATTR obrabotka_ukazatel (void* arg){
       uint32_t pin_number  = (uint32_t) arg;
 
       xQueueSendFromISR(ukazatel , &pin_number , NULL);
-//Указатель на очередь , Указатель на элемент , Указатель на переменную типа BaseType_t
-//Куда кидать , Что кидать , Нужно ли срочно переключать контекст
+//Queue pointer , Element pointer , Pointer to BaseType_t variable
+//Where to send , What to send , Whether a context switch is urgently needed
 }
 
 static void poluchatel (void* arg){
@@ -33,12 +33,12 @@ static void poluchatel (void* arg){
 
       if(xQueueReceive(ukazatel , &pin_number , portMAX_DELAY)){
 
-      int64_t current_click_time = esp_timer_get_time() / 1000; //перевожу в милисекунди 
+      int64_t current_click_time = esp_timer_get_time() / 1000; //converting to milliseconds
 
       if (current_click_time - last_click_time < 120){
-         continue; //если разнца между 2мя зарегестрированими кликами меньше 150мс то тогда пригни в начало так как это скорее всего дребезг контактов
+         continue; //if the difference between 2 registered clicks is less than 150ms then jump to the beginning as this is most likely contact bouncing
       }
-      last_click_time = current_click_time; //обновляю время после нажатия 
+      last_click_time = current_click_time; //updating time after press
 
       if(a%3 == 0){
       gpio_set_level(LED_GREEN , 0);

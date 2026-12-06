@@ -21,9 +21,9 @@
 #define NOTE_A4  440   
 #define NOTE_B4  493   
 #define NOTE_C5  523   
-#define NOTE_D5  587   
-#define NOTE_E5  659   // Добавили для правильной концовки
-#define NOTE_F5  698   // Добавили для правильной концовки
+#define NOTE_D5  587  
+#define NOTE_E5  659  
+#define NOTE_F5  698  
 #define NOTE_G5  784
 
 void buzzer_config(void){
@@ -56,11 +56,11 @@ void buzzer_config(void){
    int melody[] = {
        // Happy birthday to you
         NOTE_G4, NOTE_G4, NOTE_A4, NOTE_G4, NOTE_C5, NOTE_B4,
-        // Happy birthday to you (теперь тут правильная D5 вместо низкой D4)
+        
         NOTE_G4, NOTE_G4, NOTE_A4, NOTE_G4, NOTE_D5, NOTE_C5,
-        // Happy birthday dear Дима
+        
         NOTE_G4, NOTE_G4, NOTE_G5, NOTE_E4, NOTE_C5, NOTE_B4, NOTE_A4,
-        // Happy birthday to you!
+        
         NOTE_F5, NOTE_F5, NOTE_E5, NOTE_C5, NOTE_D5, NOTE_C5
     };
 
@@ -96,12 +96,12 @@ void buzzer_config(void){
      
     int pin[] = { 4 , 5 , 22};
     int variation[][3] = {
-        {1, 0, 0}, // Горит только первый
-        {1, 1, 0}, // Горят первый и второй
-        {0, 1, 0}, // Горит только второй
-        {1, 1, 1}, // Горят ВСЕ ТРИ сразу!
-        {0, 0, 1}, // Горит только третий
-        {0, 1, 1}, // Горят второй и третий
+        {1, 0, 0}, // Only the first one is on
+        {1, 1, 0}, // First and second are on
+        {0, 1, 0}, // Only the second one is on
+        {1, 1, 1}, // ALL THREE are on at once
+        {0, 0, 1}, // Only the third one is on
+        {0, 1, 1}, // Second and third are on
     };
 
     int amount_of_variations = 6;

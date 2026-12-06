@@ -7,7 +7,7 @@ Welcome to my repository dedicated to Embedded Systems programming! Here I colle
 ## 📂 Repository Structure & Wiring Diagrams
 
 ### 🔴 Project 01: LED Basics & Terminal Inputs
-* **Code:** `ESP32_01ST_CODE.c` — Controlling an external LED via terminal blocking inputs (`getchar`).
+* **Code:** `ESP32_01ST_CODE.c` — Controlling an external LED via terminal blocking inputs (`getchar`)
 * **Schematic:** 
   
   ![Diagram](ESP32_01ST_CODE.png)
@@ -15,7 +15,7 @@ Welcome to my repository dedicated to Embedded Systems programming! Here I colle
 ---
 
 ### 🎛️ Project 02: Direct Button Tracking (Hold)
-* **Code:** `ESP32_02ND_CODE.c` — Real-time tracking of the external button level to instantly switch the LED state.
+* **Code:** `ESP32_02ND_CODE.c` — Real-time tracking of the external button level to instantly switch the LED state
 * **Schematic:** 
   
   ![Diagram](ESP32_02ND_CODE.png)
@@ -23,7 +23,7 @@ Welcome to my repository dedicated to Embedded Systems programming! Here I colle
 ---
 
 ### 🔄 Project 03: Button State Toggle (Latch)
-* **Code:** `ESP32_03RD_CODE.c` — State toggle mechanism using soft edge tracking and internal pull-up configuration.
+* **Code:** `ESP32_03RD_CODE.c` — State toggle mechanism using soft edge tracking and internal pull-up configuration
 * **Schematic:** 
   
   ![Diagram](ESP32_02ND_CODE.png)
@@ -31,7 +31,7 @@ Welcome to my repository dedicated to Embedded Systems programming! Here I colle
 ---
 
 ### 🛡️ Project 04: Advanced Software Debouncing
-* **Code:** `ESP32_04TH_CODE.c` — Button trigger with software debouncing and an infinite hardware release wait-loop.
+* **Code:** `ESP32_04TH_CODE.c` — Button trigger with software debouncing and an infinite hardware release wait-loop
 * **Schematic:** 
   
   ![Diagram](ESP32_02ND_CODE.png)

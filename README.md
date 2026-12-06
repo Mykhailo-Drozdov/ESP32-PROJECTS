@@ -38,13 +38,46 @@ Welcome to my repository dedicated to Embedded Systems programming! Here I colle
 
 ---
 
+### 🚦 Project 05: Two-LED Alternator
+* **Code:** `ESP32_05TH_CODE.c` — Switching between Green (`GPIO 4`) and Red (`GPIO 5`) LEDs on each button press with software debouncing
+* **Schematic:** 
+  
+  ![Diagram](ESP32_05TH_CODE.png)
+
+---
+
+### 🌈 Project 06: RGB Sequence & Mode Selector
+* **Code:** `ESP32_06TH_CODE.c` — Startup running-light animation across Red (`GPIO 4`), Green (`GPIO 5`), and Blue (`GPIO 22`) LEDs, followed by cyclic color switching
+* **Schematic:** 
+  
+  ![Diagram](ESP32_06TH_CODE.png)
+
+---
+
+### ⚡ Project 07: Hardware Interrupts & FreeRTOS Queues
+* **Code:** `ESP32_07TH_CODE.c` — Hardware edge interrupts (`GPIO_INTR_NEGEDGE`) sending events from ISR to a FreeRTOS queue with non-blocking `esp_timer` debounce
+* **Schematic:** 
+  
+  ![Diagram](ESP32_06TH_CODE.png)
+
+---
+
+### 🎵 Project 08: Multitasking Music Box & Light Show
+* **Code:** `ESP32_08TH_CODE.c` — Parallel FreeRTOS tasks playing a melody via PWM (`LEDC` on `GPIO 23`) synchronized with 6 lighting patterns across three LEDs
+* **Schematic:** 
+  
+  ![Diagram](ESP32_08TH_CODE.png)
+
+---
+
+
 ## 🛠️ Environment & Tools
 
 * **Target Microcontroller:** ESP32
 * **Core Framework:** ESP-IDF (v5.x)
 
-* 
 ## 👤 Author
 
 * **Mykhailo Drozdov**
 * GitHub: [@Mykhailo-Drozdov](https://github.com/Mykhailo-Drozdov)
+

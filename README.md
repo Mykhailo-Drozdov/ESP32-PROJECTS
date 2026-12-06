@@ -2,7 +2,7 @@
 
 ![banner](assets/banner2.svg)
 
-<img src="https://img.shields.io/badge/Framework-ESP--IDF-5ad1ff?style=flat-square&labelColor=0b1a2a" width="170">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/Projects-8-5ad1ff?style=flat-square&labelColor=0b1a2a" width="170">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 </div>
 

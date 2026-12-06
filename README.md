@@ -4,9 +4,14 @@
 
 Welcome to my repository dedicated to Embedded Systems programming! Here I collect my projects and firmware written in pure C using the official Espressif IoT Development Framework (ESP-IDF) for ESP32 microcontrollers.
 
-## 📂 Repository Structure
+## 📂 Repository Structure & Wiring Diagrams
 
-*Currently empty. First firmware structure coming soon!*
+### 🔴 Project 01: LED Basics & Terminal Inputs
+* **Code:** `ESP32_01ST_CODE.c` — Controlling an external LED via terminal blocking inputs (`getchar`) with non-matching character verification.
+* **Schematic Diagram:**
+  
+  ![LED Connection Diagram](ESP32_01ST_CODE.png)
+
 
 ## 🛠️ Environment & Tools
 

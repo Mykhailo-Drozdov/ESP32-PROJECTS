@@ -17,4 +17,4 @@ Welcome to my repository dedicated to Embedded Systems programming! Here I colle
 ## 👤 Author
 
 * **Mykhailo Drozdov**
-* GitHub: [@Mykhailo-Drozdov](https://github.com)
+* GitHub: [@Mykhailo-Drozdov](https://github.com/Mykhailo-Drozdov)

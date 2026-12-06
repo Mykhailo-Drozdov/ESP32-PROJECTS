@@ -10,67 +10,61 @@ Welcome to my repository dedicated to Embedded Systems programming! Here I colle
 
 ![Repository Structure](assets/h2-structure.svg)
 
-### 🔴 Project 01: LED Basics & Terminal Inputs
-* **Code:** `ESP32_01ST_CODE.c` — Controlling an external LED via terminal blocking inputs (`getchar`)
-* **Schematic:**
+### 01 · LED Basics & Terminal Inputs
+`ESP32_01ST_CODE.c`
 
-  ![Diagram](ESP32_01ST_CODE.png)
+Controlling an external LED via terminal blocking inputs (`getchar`).
 
----
+![Diagram](ESP32_01ST_CODE.png)
 
-### 🎛️ Project 02: Direct Button Tracking (Hold)
-* **Code:** `ESP32_02ND_CODE.c` — Real-time tracking of the external button level to instantly switch the LED state
-* **Schematic:**
+### 02 · Direct Button Tracking (Hold)
+`ESP32_02ND_CODE.c`
 
-  ![Diagram](ESP32_02ND_CODE.png)
+Real-time tracking of the external button level to instantly switch the LED state.
 
----
+![Diagram](ESP32_02ND_CODE.png)
 
-### 🔄 Project 03: Button State Toggle (Latch)
-* **Code:** `ESP32_03RD_CODE.c` — State toggle mechanism using soft edge tracking and internal pull-up configuration
-* **Schematic:**
+### 03 · Button State Toggle (Latch)
+`ESP32_03RD_CODE.c`
 
-  ![Diagram](ESP32_02ND_CODE.png)
+State toggle mechanism using soft edge tracking and internal pull-up configuration.
 
----
+![Diagram](ESP32_02ND_CODE.png)
 
-### 🛡️ Project 04: Advanced Software Debouncing
-* **Code:** `ESP32_04TH_CODE.c` — Button trigger with software debouncing and an infinite hardware release wait-loop
-* **Schematic:**
+### 04 · Advanced Software Debouncing
+`ESP32_04TH_CODE.c`
 
-  ![Diagram](ESP32_02ND_CODE.png)
+Button trigger with software debouncing and an infinite hardware release wait-loop.
 
----
+![Diagram](ESP32_02ND_CODE.png)
 
-### 🚦 Project 05: Two-LED Alternator
-* **Code:** `ESP32_05TH_CODE.c` — Switching between Green (`GPIO 4`) and Red (`GPIO 5`) LEDs on each button press with software debouncing
-* **Schematic:**
+### 05 · Two-LED Alternator
+`ESP32_05TH_CODE.c`
 
-  ![Diagram](ESP32_05TH_CODE.png)
+Switching between Green (`GPIO 4`) and Red (`GPIO 5`) LEDs on each button press with software debouncing.
 
----
+![Diagram](ESP32_05TH_CODE.png)
 
-### 🌈 Project 06: RGB Sequence & Mode Selector
-* **Code:** `ESP32_06TH_CODE.c` — Startup running-light animation across Red (`GPIO 4`), Green (`GPIO 5`), and Blue (`GPIO 22`) LEDs, followed by cyclic color switching
-* **Schematic:**
+### 06 · RGB Sequence & Mode Selector
+`ESP32_06TH_CODE.c`
 
-  ![Diagram](ESP32_06TH_CODE.png)
+Startup running-light animation across Red (`GPIO 4`), Green (`GPIO 5`), and Blue (`GPIO 22`) LEDs, followed by cyclic color switching.
 
----
+![Diagram](ESP32_06TH_CODE.png)
 
-### ⚡ Project 07: Hardware Interrupts & FreeRTOS Queues
-* **Code:** `ESP32_07TH_CODE.c` — Hardware edge interrupts (`GPIO_INTR_NEGEDGE`) sending events from ISR to a FreeRTOS queue with non-blocking `esp_timer` debounce
-* **Schematic:**
+### 07 · Hardware Interrupts & FreeRTOS Queues
+`ESP32_07TH_CODE.c`
 
-  ![Diagram](ESP32_06TH_CODE.png)
+Hardware edge interrupts (`GPIO_INTR_NEGEDGE`) sending events from ISR to a FreeRTOS queue with non-blocking `esp_timer` debounce.
 
----
+![Diagram](ESP32_06TH_CODE.png)
 
-### 🎵 Project 08: Multitasking Music Box & Light Show
-* **Code:** `ESP32_08TH_CODE.c` — Parallel FreeRTOS tasks playing a melody via PWM (`LEDC` on `GPIO 23`) synchronized with 6 lighting patterns across three LEDs
-* **Schematic:**
+### 08 · Multitasking Music Box & Light Show
+`ESP32_08TH_CODE.c`
 
-  ![Diagram](ESP32_08TH_CODE.png)
+Parallel FreeRTOS tasks playing a melody via PWM (`LEDC` on `GPIO 23`) synchronized with 6 lighting patterns across three LEDs.
+
+![Diagram](ESP32_08TH_CODE.png)
 
 ---
 

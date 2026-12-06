@@ -3,7 +3,7 @@
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 
-#define LED GPIO_NUM_4
+#define LED GPIO_NUM_2
 #define boot GPIO_NUM_0
 
 int a = 1; 

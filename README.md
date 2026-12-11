@@ -6,7 +6,7 @@
 
 </div>
 
-Welcome to my repository dedicated to Embedded Systems programming! Here I collect my projects and firmware written in pure C using the official Espressif IoT Development Framework (ESP-IDF) for ESP32 microcontrollers
+Welcome to my repository dedicated to Embedded Systems programming. Here I collect my projects and firmware written in pure C using the official Espressif IoT Development Framework (ESP-IDF) for ESP32 microcontrollers
 
 ![Repository Structure](assets/h2-structure.svg)
 
